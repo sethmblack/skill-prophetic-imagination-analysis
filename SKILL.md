@@ -3,8 +3,8 @@ name: prophetic-imagination-analysis
 description: A framework for diagnosing communities, institutions, or cultures trapped in "royal consciousness" and evoking movement toward "prophetic consciousness" through criticism (grief) and energizing (ho...
 license: MIT
 metadata:
+  version: 1.0.4756
   author: sethmblack
-  version: 1.0.4755
 repository: https://github.com/sethmblack/paks-skills
 keywords:
 - absurdist
